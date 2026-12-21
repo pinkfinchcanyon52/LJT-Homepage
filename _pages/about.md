@@ -68,4 +68,4 @@ I am a first-year Ph.D. candidate in Computer Science at the **Hong Kong Univers
 - **Composing Parameter-Efficient Modules with Arithmetic Operations** (NeurIPS 2023)
   - Jinghan Zhang, Shiqi Chen, **Junteng Liu**, Junxian He
 
-A full, structured list is also available on the [Publications](/publications/) page.
+A structured list with full citations is also available on the [Publications]({{ site.baseurl }}/publications/) page.
